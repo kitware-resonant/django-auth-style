@@ -17,7 +17,7 @@
   },
   "devDependencies": {
     "@tailwindcss/cli": "^4.3.3",
-    "rustywind": "^0.28.0"
+    "rustywind": "^0.29.0"
   },
   "scripts": {
     "test": "rustywind --check-formatted ./auth_style/templates",
