@@ -13,6 +13,8 @@ jobs:
           fetch-depth: 0
       - name: Install uv
         uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
+        with:
+          version-file: uv.lock
       - name: Update snapshots
         run: |
           uv run tox -e test -- --update-snapshots
