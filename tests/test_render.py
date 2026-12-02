@@ -66,6 +66,8 @@ def test_render_non_form_errors(
         "account_logout",
         # View with an "img" element
         "mfa_activate_totp",
+        # View with a "select" field
+        "account_request_reauthentication_code",
     ],
 )
 def test_render_logged_in(
