@@ -88,6 +88,8 @@ ACCOUNT_RATE_LIMITS = False
 
 # Enable "mfa_list_webauthn" view
 MFA_SUPPORTED_TYPES = ["totp", "webauthn", "recovery_codes"]
+# Allow MFA views to be reached without reauthenticating first
+MFA_REAUTHENTICATION_REQUIRED = False
 
 SOCIALACCOUNT_PROVIDERS: dict[str, dict[str, Any]] = {
     "apple": {"APP": {}},
