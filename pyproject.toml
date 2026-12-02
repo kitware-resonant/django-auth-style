@@ -65,7 +65,7 @@ dev = [
   "django-extensions==4.1",
   "django-oauth-toolkit==3.4.1",
   "ipython==9.19.1",
-  "tox==4.67.16",
+  "tox==4.67.17",
   "tox-uv==1.37.10",
   "watchdog==6.0.0",
   "werkzeug==3.1.9",
