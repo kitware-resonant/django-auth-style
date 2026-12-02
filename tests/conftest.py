@@ -50,17 +50,6 @@ def default_site(transactional_db: None) -> Site:
 
 
 @pytest.fixture
-def mock_recently_authenticated(mocker: MockerFixture, settings: Settings) -> MockType:
-    settings.ACCOUNT_REAUTHENTICATION_REQUIRED = True
-
-    # Allauth MFA views do not respect the ACCOUNT_REAUTHENTICATION_REQUIRED setting
-    return mocker.patch(
-        "allauth.account.internal.flows.reauthentication.did_recently_reauthenticate",
-        return_value=True,
-    )
-
-
-@pytest.fixture
 def user(transactional_db: None) -> User:
     user = User.objects.create_user(
         username="test_user",
@@ -143,7 +132,6 @@ def authenticated_context(
     context: BrowserContext,
     client: Client,
     user: User,
-    mock_recently_authenticated: MockType,
 ) -> BrowserContext:
     # Use force_login + cookie injection instead of filling the login form for speed.
     client.force_login(user)
