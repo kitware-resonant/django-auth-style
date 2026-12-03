@@ -8,6 +8,7 @@
   default: true;
   prefersdark: false;
   color-scheme: "light";
+  themecontroller: false;
 
   --color-base-100: #fafafa;
   --color-base-200: #f0f0f0;
@@ -53,6 +54,7 @@
   default: false;
   prefersdark: true;
   color-scheme: "dark";
+  themecontroller: false;
 
   --color-base-100: #1B2733;
   --color-base-200: #15202B;
