@@ -75,7 +75,7 @@ lint = [
 ]
 type = [
   "mypy==2.4.1",
-  "django-stubs[compatible-mypy]==6.1.2",
+  "django-stubs[compatible-mypy]==6.1.3",
 ]
 test = [
   "django-allauth[mfa,socialaccount]==65.23.1",
