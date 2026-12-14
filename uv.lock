@@ -526,29 +526,29 @@ wheels = [
 
 [[package]]
 name = "django"
-version = "6.1.3"
+version = "6.1.4"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "asgiref" },
     { name = "sqlparse" },
     { name = "tzdata", marker = "sys_platform == 'win32'" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/55/79/49a609ea76ec51404b482932e33f1e6858946b920232c11b11a25bea3032/django-6.1.3.tar.gz", hash = "sha256:b5d2d9e35295065d13b1927b3f19a59bd119f737aa6299def14ccca1ae3c8c0d", size = 11306257, upload-time = "2026-11-03T15:21:26.142Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/24/ee/343918ea09635e6971a2ade48e3d5faf44a2fc26d5b2afc83aa818b66ecd/django-6.1.4.tar.gz", hash = "sha256:15426d60693e8d1cdeb73cbbb776a2222a6953cf9e16de32e303bd9581e3cbef", size = 11335413, upload-time = "2026-12-02T12:54:18.173Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/77/f2/adbe0352c6673f7b608724be5f69962c80ba1d06f8ed60fa4bfbec258b08/django-6.1.3-py3-none-any.whl", hash = "sha256:a0530e3fdac55d34ccc5893c36f6c57d7a7083064f3d414537e51473648b3290", size = 8424610, upload-time = "2026-11-03T15:21:19.64Z" },
+    { url = "https://files.pythonhosted.org/packages/5e/fa/9d178231a76bcfbf70335e39dabdb7ab78ab31ed8b88592c2e984fc7f506/django-6.1.4-py3-none-any.whl", hash = "sha256:941282c664a01ab88c5d895c53ddcd30bb171df880a8f21cae526823ee6ce57b", size = 8440762, upload-time = "2026-12-02T12:54:11.868Z" },
 ]
 
 [[package]]
 name = "django-allauth"
-version = "65.23.0"
+version = "65.23.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "asgiref" },
     { name = "django" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/cd/04/ccb3b481a8e9713806f60c4ab55993dd077be16b357ecd6f0afc47285ebe/django_allauth-65.23.0.tar.gz", hash = "sha256:5e8ca636ef95bd8dc50d715f1f803b79f8121381eb96d243926e0a407c39283c", size = 2362301, upload-time = "2026-11-25T19:04:50.826Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/bd/f9/669bb751d47183232beb6adaaa1833f4f8e39bfb5cd862c2336f5438aebf/django_allauth-65.23.1.tar.gz", hash = "sha256:58388ee5b48b35f55c1cee975ca29056f0566fad91713ed07a2ed9a1016694cd", size = 2365882, upload-time = "2026-12-04T03:59:22.123Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/e2/3e/7dda7f1b5e0f047421806c08586f5aa04a39d4db2f3341d3d3983828c628/django_allauth-65.23.0-py3-none-any.whl", hash = "sha256:f6459e4497cda2ef2401bc8e88a7519f7fd496e008d2895c216ef3c350260670", size = 2125414, upload-time = "2026-11-25T19:04:46.603Z" },
+    { url = "https://files.pythonhosted.org/packages/ba/dc/f0c24c30efd0b0868b06010d959ae97d8be9833e63f09dfa79b8e75de0d2/django_allauth-65.23.1-py3-none-any.whl", hash = "sha256:b85dbf022452243caa888fd3cae2e03d651f4270b751fe93f2e1bac9bfaed1e6", size = 2126638, upload-time = "2026-12-04T03:59:17.758Z" },
 ]
 
 [package.optional-dependencies]
@@ -620,21 +620,21 @@ provides-extras = ["allauth", "oauth-toolkit"]
 
 [package.metadata.requires-dev]
 dev = [
-    { name = "django", specifier = "==6.1.3" },
-    { name = "django-allauth", extras = ["mfa", "socialaccount"], specifier = "==65.23.0" },
+    { name = "django", specifier = "==6.1.4" },
+    { name = "django-allauth", extras = ["mfa", "socialaccount"], specifier = "==65.23.1" },
     { name = "django-browser-reload", specifier = "==1.21.0" },
     { name = "django-debug-toolbar", specifier = "==8.0.0" },
     { name = "django-extensions", specifier = "==4.1" },
     { name = "django-oauth-toolkit", specifier = "==3.4.2" },
     { name = "ipython", specifier = "==9.19.1" },
-    { name = "tox", specifier = "==4.67.19" },
-    { name = "tox-uv", specifier = "==1.37.10" },
+    { name = "tox", specifier = "==4.68.3" },
+    { name = "tox-uv", specifier = "==1.38.0" },
     { name = "watchdog", specifier = "==6.0.0" },
     { name = "werkzeug", specifier = "==3.1.9" },
 ]
 lint = [{ name = "ruff", specifier = "==0.17.6" }]
 test = [
-    { name = "django-allauth", extras = ["mfa", "socialaccount"], specifier = "==65.23.0" },
+    { name = "django-allauth", extras = ["mfa", "socialaccount"], specifier = "==65.23.1" },
     { name = "django-coverage-plugin", specifier = "==3.2.2" },
     { name = "freezegun", specifier = "==1.5.5" },
     { name = "pytest", specifier = "==9.2.0" },
@@ -1711,7 +1711,7 @@ wheels = [
 
 [[package]]
 name = "tox"
-version = "4.67.19"
+version = "4.68.3"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "cachetools" },
@@ -1726,34 +1726,34 @@ dependencies = [
     { name = "typing-extensions", marker = "python_full_version < '3.13'" },
     { name = "virtualenv" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/11/26/240421818344660d304d5d66b2568ebbf9908a41be79a113050d1d393f0e/tox-4.67.19.tar.gz", hash = "sha256:b9e57faab4f49219f65551ceb13e8c2df827b0bd4069e9f9ed6d21b899674106", size = 518803, upload-time = "2026-12-01T22:21:45.717Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/84/6e/5f10a25275031443d68121e64c9713ae60ec4806b426e6c40b548522085c/tox-4.68.3.tar.gz", hash = "sha256:b0fef7470a903aca0d09200676d05b326634ae2c00ee5f116499bfe195fc873c", size = 538692, upload-time = "2026-12-10T00:48:27.075Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/ff/73/b2ae146a350059238a34091dba9a1c1795612a75101386082193a7b3f59d/tox-4.67.19-py3-none-any.whl", hash = "sha256:586fe6dbc9ead1b41b0d650c4e6c69a933bdba789598f65dd9e62bc1343d8f5a", size = 396491, upload-time = "2026-12-01T22:21:44.076Z" },
+    { url = "https://files.pythonhosted.org/packages/f2/52/f7f33dc7563e94b1cefba44ca1afe0b3bf1a9d5c3ae7779bf27b06d89edd/tox-4.68.3-py3-none-any.whl", hash = "sha256:24fa1118893967a80b54b6763f82de4c0447b80388eb80520d6f525d4f7518da", size = 405307, upload-time = "2026-12-10T00:48:25.236Z" },
 ]
 
 [[package]]
 name = "tox-uv"
-version = "1.37.10"
+version = "1.38.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "tox-uv-bare" },
     { name = "uv" },
 ]
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/8e/bf/5883b9b607b29715c63e603b762790d633a671667c6929f671d9764b4199/tox_uv-1.37.10-py3-none-any.whl", hash = "sha256:bf825377e603bfe66dd5dbb2a42294edf8711ad7a91e098114d3ca497a512fd1", size = 66317, upload-time = "2026-11-27T20:55:01.804Z" },
+    { url = "https://files.pythonhosted.org/packages/bf/23/9545b0a2613096f62493ffb889c5fcbc9553d3b28b78d88ff918bd5a132f/tox_uv-1.38.0-py3-none-any.whl", hash = "sha256:e761a031c4278e2edc2efdf4106f3ea1f6dedb79631ef44a95d0e1d8ae586c2c", size = 66380, upload-time = "2026-12-09T02:23:48.273Z" },
 ]
 
 [[package]]
 name = "tox-uv-bare"
-version = "1.37.10"
+version = "1.38.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "packaging" },
     { name = "tox" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/1f/2c/f662d7faa203425cdea912287e0c58f399caa60a1293f0e1eddf115939b0/tox_uv_bare-1.37.10.tar.gz", hash = "sha256:5efd1b2d4ca72eb61968a1747d6acb4f0542b530fc000d6caa9a31aedb8cb499", size = 42919, upload-time = "2026-11-27T20:55:04.208Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/4a/b2/4d3fc5d92a01709b9ec81a5a8067949e1741255fa62bc670401a14f6a255/tox_uv_bare-1.38.0.tar.gz", hash = "sha256:e355c15ed8d6ddffefa171f381b3e16481f494ab84c365d4676cd60ac2033e33", size = 43655, upload-time = "2026-12-09T02:23:50.734Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/c5/50/44f7abd84421ae94bed094e54fcf812bf4ba62d746b4760a0726fc0685ac/tox_uv_bare-1.37.10-py3-none-any.whl", hash = "sha256:a883cdd80a8cada86fda2305cba3748a4ac38c929c458e92cc48971ad7c9b59a", size = 84078, upload-time = "2026-11-27T20:55:03.064Z" },
+    { url = "https://files.pythonhosted.org/packages/9f/7d/497309a3ed078efff24920a3d0d603ad1bdd691721aad9a83a7772e7b1bd/tox_uv_bare-1.38.0-py3-none-any.whl", hash = "sha256:ba166b3ca7f98a7ecda3c9d774b8b4b72db0d72bbec10e33266ca1d0cdea2957", size = 84392, upload-time = "2026-12-09T02:23:49.475Z" },
 ]
 
 [[package]]
