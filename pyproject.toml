@@ -249,8 +249,6 @@ filterwarnings = [
   'ignore:unclosed <socket\.socket:ResourceWarning',
   # https://github.com/whtsky/pixelmatch-py/issues/170
   "ignore:Image.Image.getdata is deprecated:DeprecationWarning:pixelmatch.contrib.PIL",
-  # https://github.com/microsoft/playwright-pytest/issues/341
-  'ignore:Session-scoped fixtures defined as instance methods are deprecated\.:pytest.PytestRemovedIn10Warning',
 ]
 
 [tool.coverage.run]
